@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  
+  <title>Frontend Mentor | Huddle landing page with single introductory section</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      background: hsl(257, 40%, 49%) url(images/bg-desktop.svg) no-repeat top center; background-size: cover; min-height: 100vh; width: 100%; margin: 0; padding: 0; font-family:'Poppins', sans-serif;}
+    .header{
+      margin: 10px 50px;
+      cursor: pointer;}
+    .header img{max-width:60vw;}
+    .hero{ display: flex; flex-direction: row; align-items: center;
+    }
+    main{
+      margin: 10px 30px;
+    }
+    .hero-content{ 
+      display: flex; margin-top: 20px; margin-left: 50px;}
+    .mockups img{ 
+      width: 40vw;}
+    .descript{
+      display: flex; flex-direction: column; color: white; margin-left: 30px; margin-right: 80px; margin-top: 30px;}
+    .hello-title{
+      font-size: 3rem;
+    }
+    .hero-desc{
+      font-size: 1em; margin-top: 5px; margin-right: 130px;
+    }
+    .btn{
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+      font-size: medium;
+      justify-content: center; color: white;  width: 11vw ;border-radius: 40px; height: 8vh; background-color:hsl(300, 50%, 56%);
+      cursor: pointer;
+    }
+    .btn:hover{
+      background-color: hsl(300, 69%, 71%);
+    }
+    footer{
+      position: relative;
+    }
+    .social-links{
+      position: absolute;
+      justify-content:flex-end;
+      flex-direction: column;
+      display: flex;
+      flex-direction: row;
+      cursor: pointer;
+      position: relative;
+    }
+    .social-links a{
+      text-decoration: none;
+      width: 30px;
+      height: 30px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      color: white; justify-content: center;
+      border-radius: 50%;
+      border: 1px white solid;
+      margin: 10px;
+    }
+    .social-links a:hover{
+      color: hsl(300, 50%, 56%);
+      border: 1px hsl(300, 50%, 56%) solid;
+    }
+    .attribution {
+      font-size: 11px; text-align: center; }
+    .attribution a  { color: white;}
+
+    @media (max-width: 768px){
+      .hero-content{
+       flex-direction: column; 
+      }
+      .hero-content{
+        margin: 0;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+      }
+      .descript{
+        margin: 20px 0;
+        padding: 0 15px;
+      }
+      .hero-desc{
+        margin-right: 0;
+      }
+      .mockups img{
+        width: 80vw;
+      }
+      .btn{
+        width: auto;
+        padding: 12px 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <img src="images/logo.svg" alt="logo">
+  </header>
+  <main class="hero">
+    <div class="hero-content">
+      <div class="mockups">
+        <img src="images/illustration-mockups.svg" alt="mockups">
+      </div>
+      <div class="descript">
+        <h1 class="hello-title">Build The Community Your Fans Will Love</h1>
+        <p class="hero-desc">Huddle re-imagines the way we build communities. You have a voice, but so does your audience.Create connections with your users as you engage in genuine discussion.</p>
+        <button class="btn" href="#">Register</button></a>
+        
+      </div>
+  </div>
+  </main>
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#" class="icon-fb">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+      <a href="#" class="icon-twit">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+      <a href="" class="icon-ig">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="https://github.com/fai-noo">Fai-noo</a>.
+    </p>
+  </footer>
+</body>
+</html>
